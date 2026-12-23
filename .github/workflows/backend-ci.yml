@@ -1,0 +1,33 @@
+name: Backend CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Restore, build, and test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore backend/HIREDEX.sln
+
+      - name: Build solution
+        run: dotnet build backend/HIREDEX.sln --configuration Release --no-restore
+
+      - name: Run automated tests
+        run: dotnet test backend/HIREDEX.sln --configuration Release --no-build --verbosity normal
