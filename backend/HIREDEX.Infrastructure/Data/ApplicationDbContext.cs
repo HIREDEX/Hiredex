@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace HIREDEX.Infrastructure.Persistence.Context;
+namespace HIREDEX.Infrastructure.Data;
 
 /// <summary>
 /// Entity Framework Core context for HIREDEX persistence.

@@ -1,9 +1,9 @@
-using HIREDEX.Infrastructure.Persistence.Context;
+using HIREDEX.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HIREDEX.Infrastructure.DependencyInjection;
+namespace HIREDEX.Infrastructure;
 
 /// <summary>
 /// Registers infrastructure services with the dependency injection container.
