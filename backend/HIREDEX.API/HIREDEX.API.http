@@ -1,0 +1,6 @@
+@HIREDEX.API_HostAddress = http://localhost:5096
+
+GET {{HIREDEX.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
