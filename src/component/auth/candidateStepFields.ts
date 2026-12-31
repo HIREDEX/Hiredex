@@ -1,5 +1,13 @@
-import type { FieldConfig } from '@/types/common.types';
-import { EXPERIENCE_LEVELS, JOB_TYPES } from '@/constants/jobConstants';
+interface FieldConfig {
+  name: string;
+  label: string;
+  type?: 'text' | 'email' | 'password' | 'select' | 'date' | 'textarea';
+  options?: readonly string[];
+  placeholder?: string;
+}
+
+const EXPERIENCE_LEVELS = ['Entry level', 'Mid level', 'Senior level', 'Executive'];
+const JOB_TYPES = ['Full-time', 'Part-time', 'Contract', 'Internship', 'Temporary'];
 
 export const CANDIDATE_STEP_LABELS = ['Personal info', 'Professional info', 'Resume', 'Photo and review', 'Create account'];
 
